@@ -150,7 +150,6 @@ jupyter lab
 **Wendell Barbosa Costa**
 - **GitHub:** [github.com/wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
 - **LinkedIn:** [linkedin.com/in/wendell-barbosa-costa-3728191a1](https://www.linkedin.com/in/wendell-barbosa-costa-3728191a1)
-- **E-mail:** wendellbarbosacosta@gmail.com
 
 ---
 
